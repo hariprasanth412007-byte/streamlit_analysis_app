@@ -1,0 +1,5 @@
+streamlit #To run a web application in browser using python
+pandas #For data manipulation and analysis
+pyPDF2 #For PDF file processing
+textblob #For text processing
+plotly #For data visualization
